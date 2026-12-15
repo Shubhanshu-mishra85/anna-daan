@@ -1,5 +1,6 @@
+
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,9 +8,11 @@
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
-<title>Anna Daan – bacha khana, zarooratmand tak</title>
+<title>Anna Daan – Don't Waste Food, Share It</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
+
 <style>
 :root{
   --turmeric:#F6B800; --beet:#4F0F2B; --leaf:#1B6B47; --chalk:#FFF9E8; --chili:#D6341F;
@@ -30,7 +33,7 @@ nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0
 .brand{font-size:1.7rem;font-weight:800;text-decoration:none}
 .nav-a{font-weight:600;text-decoration:none;border-bottom:2px solid var(--turmeric)}
 
-/* hero */
+/* Hero section */
 .hero{background:var(--turmeric);color:#4F0F2B;border-radius:0 0 48px 48px;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;align-items:center;padding-bottom:56px}
 .hero h1{font-size:clamp(2.8rem,8.5vw,6.2rem);font-weight:800;margin:18px 0 20px}
@@ -41,7 +44,7 @@ nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0
 .btn:active{transform:scale(.97)}
 .hero nav a{color:#4F0F2B}
 
-/* thali: the one memorable thing */
+/* Interactive food plate */
 .thali{aspect-ratio:1;border-radius:50%;background:#4F0F2B;padding:7%;position:relative;box-shadow:0 0 0 10px rgba(79,15,43,.14);max-width:420px;margin:0 auto;width:100%}
 .thali-in{display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(6,1fr);gap:4%;width:100%;height:100%}
 .bowl{border-radius:50%;display:grid;place-items:center;font:800 clamp(.7rem,1.8vw,.95rem)/1.1 'Bricolage Grotesque',sans-serif;text-align:center;color:#fff;cursor:pointer;border:0;transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
@@ -54,7 +57,7 @@ nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0
 .b6{grid-area:1/1/4/2;background:#2E8B5E}
 .thali-note{text-align:center;font-weight:600;margin-top:14px;min-height:3.2em}
 
-/* app */
+/* Donation application */
 section{padding:64px 0}
 h2{font-size:clamp(2rem,5vw,3.2rem);font-weight:800;margin-bottom:10px}
 .sub{color:var(--muted);max-width:52ch;margin-bottom:28px}
@@ -92,7 +95,7 @@ input:focus,select:focus{border-color:var(--ink);outline:none}
 .done{opacity:.6}
 .empty{border:2px dashed var(--line);border-radius:28px;padding:28px;text-align:center;color:var(--muted)}
 
-/* steps */
+/* How it works */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:2px solid var(--ink)}
 .step{padding:22px 22px 0 0}
 .step+.step{padding-left:22px;border-left:2px solid var(--line)}
@@ -112,86 +115,148 @@ footer p{max-width:60ch}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
+
 <body>
 
 <header class="hero">
   <div class="wrap" style="display:block;padding-bottom:0">
-    <nav><a class="brand" href="#">Anna Daan</a><a class="nav-a" href="#app">Khana post karo</a></nav>
+    <nav>
+      <a class="brand" href="#">Anna Daan</a>
+      <a class="nav-a" href="#app">Donate Food</a>
+    </nav>
   </div>
+
   <div class="wrap">
     <div>
-      <h1>Khana mat fenko. Baant do.</h1>
-      <p>Shaadi, party ya canteen me khana bach gaya? 30 second me post karo. Paas ka NGO ya volunteer utha lega, safe time khatam hone se pehle.</p>
+      <h1>Don't Waste Food. Share It.</h1>
+      <p>
+        Have leftover food from a wedding, party, or canteen?
+        Post it in just 30 seconds. A nearby NGO or volunteer
+        can collect it before the safe time limit expires.
+      </p>
       <div class="btns">
-        <a class="btn" href="#app">Khana hai, post karna hai</a>
-        <a class="btn ghost" href="#feed">Khana chahiye, dekhna hai</a>
+        <a class="btn" href="#app">I Have Food to Donate</a>
+        <a class="btn ghost" href="#feed">Find Available Food</a>
       </div>
     </div>
+
     <div>
-      <div class="thali" aria-label="Thaali, har katori dabake dekho">
+      <div class="thali" aria-label="Interactive food plate. Click each bowl to learn about food.">
         <div class="thali-in">
-          <button class="bowl b1" data-t="Dal, chawal, sabzi: sab veg khana 6 ghante tak safe rehta hai.">Dal</button>
-          <button class="bowl b2" data-t="Salad aur raita: jaldi uthao, 2 ghante ke andar.">Salad</button>
-          <button class="bowl b3" data-t="Mithai: 8 ghante tak theek, par dabbe me band rakho.">Mithai</button>
-          <button class="bowl b4" data-t="Roti, puri, naan: sukhne se pehle foil me lapeto.">Roti</button>
-          <button class="bowl b5" data-t="Non-veg: sirf 4 ghante. Timer dekhke hi pickup karo.">Non-veg</button>
-          <button class="bowl b6" data-t="Chawal aur pulao: thanda hone se pehle packing karo.">Chawal</button>
+          <button class="bowl b1" data-t="Dal, rice, and vegetables: handle and store vegetarian food safely.">Dal</button>
+          <button class="bowl b2" data-t="Salad and raita: collect promptly and keep properly refrigerated.">Salad</button>
+          <button class="bowl b3" data-t="Sweets: keep covered and store according to their ingredients and temperature requirements.">Sweets</button>
+          <button class="bowl b4" data-t="Roti, puri, and naan: keep covered and protected from contamination.">Roti</button>
+          <button class="bowl b5" data-t="Non-vegetarian food: check storage conditions and food safety before collection.">Non-Veg</button>
+          <button class="bowl b6" data-t="Rice and pulao: cool and store safely to prevent bacterial growth.">Rice</button>
         </div>
       </div>
-      <p class="thali-note" id="thaliNote" aria-live="polite">Katori dabao, safe time jaano.</p>
+      <p class="thali-note" id="thaliNote" aria-live="polite">
+        Click a bowl to learn more about food safety.
+      </p>
     </div>
   </div>
 </header>
 
 <main class="wrap">
   <section id="app">
-    <h2>Ek tap me, khana nikla.</h2>
-    <p class="sub">Form bharo. Neeche live list me turant dikhega, aur timer batayega kitna time bacha hai.</p>
+    <h2>Donate Food in One Tap.</h2>
+    <p class="sub">
+      Fill out the form. Your donation will appear in the live list below,
+      along with its remaining time.
+    </p>
+
     <div class="app">
       <form id="f">
-        <label>Kahan ka khana hai
-          <input id="place" required maxlength="60" placeholder="Jaise: Sharma ji ki shaadi, Rampur">
+        <label>
+          Food Pickup Location
+          <input id="place" required maxlength="60"
+          placeholder="e.g. Sharma Wedding Hall, Rampur">
         </label>
-        <label>Khana kaisa hai
+
+        <label>
+          Food Category
           <div class="seg">
-            <label><input type="radio" name="type" value="veg" checked><span>Veg</span></label>
-            <label><input type="radio" name="type" value="nv" class="nv"><span>Non-veg</span></label>
+            <label>
+              <input type="radio" name="type" value="veg" checked>
+              <span>Vegetarian</span>
+            </label>
+            <label>
+              <input type="radio" name="type" value="nv" class="nv">
+              <span>Non-Vegetarian</span>
+            </label>
           </div>
         </label>
+
         <div class="row">
-          <label>Kitne log ka
-            <input id="plates" type="number" min="1" max="2000" required placeholder="50">
+          <label>
+            Number of Servings
+            <input id="plates" type="number" min="1" max="2000"
+            required placeholder="50">
           </label>
-          <label>Kitne ghante pehle bana
-            <input id="ago" type="number" min="0" max="12" step="0.5" value="1" required>
+
+          <label>
+            Hours Since Preparation
+            <input id="ago" type="number" min="0" max="12"
+            step="0.5" value="1" required>
           </label>
         </div>
-        <label>Phone number
-          <input id="phone" type="tel" required pattern="[0-9]{10}" placeholder="10 digit">
+
+        <label>
+          Contact Number
+          <input id="phone" type="tel" required
+          pattern="[0-9]{10}" placeholder="10-digit mobile number">
         </label>
-        <button class="btn" type="submit">Post karo</button>
-        <p class="hint">Veg khana 6 ghante, non-veg 4 ghante safe maana gaya hai. Timer khatam hone ke baad post apne aap hat jaata hai.</p>
+
+        <button class="btn" type="submit">Publish Donation</button>
+
+        <p class="hint">
+          The application uses general demonstration time limits of
+          6 hours for vegetarian food and 4 hours for non-vegetarian food.
+          Expired posts are automatically removed from the list.
+          These limits do not guarantee food safety.
+        </p>
       </form>
 
       <div class="feed" id="feed">
         <div class="feed-head">
-          <h3 style="font-size:1.6rem">Abhi live</h3>
-          <div><button class="chip" data-f="all" aria-pressed="true">Sab</button>
-          <button class="chip" data-f="veg" aria-pressed="false">Veg</button>
-          <button class="chip" data-f="nv" aria-pressed="false">Non-veg</button></div>
+          <h3 style="font-size:1.6rem">Live Food Donations</h3>
+          <div>
+            <button class="chip" data-f="all" aria-pressed="true">All</button>
+            <button class="chip" data-f="veg" aria-pressed="false">Vegetarian</button>
+            <button class="chip" data-f="nv" aria-pressed="false">Non-Vegetarian</button>
+          </div>
         </div>
+
         <div id="list" class="feed" aria-live="polite"></div>
       </div>
     </div>
   </section>
 
   <section>
-    <h2>Teen kadam, bas.</h2>
-    <p class="sub">Koi app install nahi, koi lamba login nahi.</p>
+    <h2>Three Simple Steps.</h2>
+    <p class="sub">
+      No app installation. No lengthy registration process.
+    </p>
+
     <div class="steps">
-      <div class="step"><div class="n">1</div><h3>Post</h3><p>Host khana, quantity aur phone number daalta hai.</p></div>
-      <div class="step"><div class="n">2</div><h3>Claim</h3><p>Paas ka volunteer ya NGO “Main utha lunga” dabata hai.</p></div>
-      <div class="step"><div class="n">3</div><h3>Pickup</h3><p>Safe time ke andar khana zarooratmand tak pahunchta hai.</p></div>
+      <div class="step">
+        <div class="n">1</div>
+        <h3>Post</h3>
+        <p>The host shares the food details, quantity, and contact number.</p>
+      </div>
+
+      <div class="step">
+        <div class="n">2</div>
+        <h3>Claim</h3>
+        <p>A nearby volunteer or NGO clicks "Claim Food" to collect the donation.</p>
+      </div>
+
+      <div class="step">
+        <div class="n">3</div>
+        <h3>Pickup</h3>
+        <p>Food is collected and delivered to people in need, subject to safe handling.</p>
+      </div>
     </div>
   </section>
 </main>
@@ -199,147 +264,428 @@ footer p{max-width:60ch}
 <footer>
   <div class="wrap">
     <h3 style="font-size:1.8rem;margin-bottom:8px">Anna Daan</h3>
-    <p>Khana kachre me nahi, kisi ki thaali me jaana chahiye.</p>
+    <p>
+      Food belongs on someone's plate, not in the trash.
+    </p>
   </div>
 </footer>
+
 <div id="toast" role="status"></div>
 
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
 <script>
 (function(){
-  // ---- Database (SQL on Supabase), plain fetch, no library ----
+
+  // ---- Database: Supabase REST API using native fetch ----
+
   var SB_URL='https://apsnafftvqipaunzezml.supabase.co';
   var SB_KEY='PASTE_PUBLISHABLE_KEY_HERE';
+
   var ONLINE=SB_KEY.indexOf('sb_publishable_')===0;
   var KEY='anna_daan_posts_v1', H=3600000, WIN={veg:6,nv:4};
+
   var filter='all', posts=[];
-  var $=function(s){return document.querySelector(s)};
+
+  var $=function(s){return document.querySelector(s);};
 
   function api(path,opt){
     opt=opt||{};
-    opt.headers=Object.assign({apikey:SB_KEY,'Content-Type':'application/json'},opt.headers||{});
+
+    opt.headers=Object.assign({
+      apikey:SB_KEY,
+      'Content-Type':'application/json'
+    },opt.headers||{});
+
     return fetch(SB_URL+'/rest/v1/'+path,opt).then(function(r){
       if(!r.ok) throw new Error(r.status);
-      return r.status===204?null:r.text().then(function(t){return t?JSON.parse(t):null;});
+
+      return r.status===204?null:r.text().then(function(t){
+        return t?JSON.parse(t):null;
+      });
     });
   }
-  function toLocal(r){return {id:r.id,place:r.place,type:r.type,plates:r.plates,made:Date.parse(r.made_at),phone:r.phone,claimed:r.claimed};}
 
-  // ---- DSA: min-heap, sabse kam time wala khana sabse upar ----
-  function MinHeap(key){this.a=[];this.k=key;}
+  function toLocal(r){
+    return {
+      id:r.id,
+      place:r.place,
+      type:r.type,
+      plates:r.plates,
+      made:Date.parse(r.made_at),
+      phone:r.phone,
+      claimed:r.claimed
+    };
+  }
+
+  // ---- DSA: Min-Heap, prioritizing food with the least remaining time ----
+
+  function MinHeap(key){
+    this.a=[];
+    this.k=key;
+  }
+
   MinHeap.prototype.push=function(x){
     var a=this.a,k=this.k,i=a.push(x)-1;
-    while(i>0){var p=(i-1)>>1; if(k(a[p])<=k(a[i]))break; var t=a[p];a[p]=a[i];a[i]=t;i=p;}
+
+    while(i>0){
+      var p=(i-1)>>1;
+
+      if(k(a[p])<=k(a[i]))break;
+
+      var t=a[p];
+      a[p]=a[i];
+      a[i]=t;
+      i=p;
+    }
   };
+
   MinHeap.prototype.pop=function(){
     var a=this.a,k=this.k,top=a[0],last=a.pop();
-    if(a.length){a[0]=last;var i=0,n=a.length;
-      for(;;){var l=2*i+1,r=l+1,m=i;
+
+    if(a.length){
+      a[0]=last;
+      var i=0,n=a.length;
+
+      for(;;){
+        var l=2*i+1,r=l+1,m=i;
+
         if(l<n&&k(a[l])<k(a[m]))m=l;
         if(r<n&&k(a[r])<k(a[m]))m=r;
-        if(m===i)break;var t=a[m];a[m]=a[i];a[i]=t;i=m;}
+
+        if(m===i)break;
+
+        var t=a[m];
+        a[m]=a[i];
+        a[i]=t;
+        i=m;
+      }
     }
+
     return top;
   };
+
   function sortByExpiry(items){
     var h=new MinHeap(left),out=[];
-    items.forEach(function(p){h.push(p);});
-    while(h.a.length)out.push(h.pop());
+
+    items.forEach(function(p){
+      h.push(p);
+    });
+
+    while(h.a.length){
+      out.push(h.pop());
+    }
+
     return out;
   }
 
+  // ---- Local browser storage ----
+
   function localLoad(){
-    try{var r=localStorage.getItem(KEY); if(r) return JSON.parse(r);}catch(e){}
+    try{
+      var r=localStorage.getItem(KEY);
+
+      if(r)return JSON.parse(r);
+
+    }catch(e){}
+
     var n=Date.now();
+
     return [
-      {id:1,place:'Gupta ji ki shaadi, Civil Lines',type:'veg',plates:80,made:n-1.5*H,phone:'9876500001',claimed:false},
-      {id:2,place:'College canteen, Block B',type:'nv',plates:25,made:n-3.2*H,phone:'9876500002',claimed:false}
+      {
+        id:1,
+        place:'Gupta Wedding, Civil Lines',
+        type:'veg',
+        plates:80,
+        made:n-1.5*H,
+        phone:'9876500001',
+        claimed:false
+      },
+      {
+        id:2,
+        place:'College Canteen, Block B',
+        type:'nv',
+        plates:25,
+        made:n-3.2*H,
+        phone:'9876500002',
+        claimed:false
+      }
     ];
   }
-  function localSave(){try{localStorage.setItem(KEY,JSON.stringify(posts));}catch(e){}}
-  function toast(m){var t=$('#toast');t.textContent=m;t.classList.add('on');setTimeout(function(){t.classList.remove('on')},2400);}
-  function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML;}
-  function left(p){return WIN[p.type]*H-(Date.now()-p.made);}
-  function fmt(ms){var m=Math.max(0,Math.floor(ms/60000));return Math.floor(m/60)+'h '+('0'+(m%60)).slice(-2)+'m';}
 
-  function fetchPosts(){
-    if(!ONLINE){render();return Promise.resolve();}
-    return api('posts?select=*&order=made_at.desc&limit=200')
-      .then(function(rows){posts=(rows||[]).map(toLocal);render();})
-      .catch(function(){toast('Internet ya database check karo.');});
+  function localSave(){
+    try{
+      localStorage.setItem(KEY,JSON.stringify(posts));
+    }catch(e){}
   }
 
+  // ---- Notifications and helper functions ----
+
+  function toast(m){
+    var t=$('#toast');
+
+    t.textContent=m;
+    t.classList.add('on');
+
+    setTimeout(function(){
+      t.classList.remove('on');
+    },2400);
+  }
+
+  function esc(s){
+    var d=document.createElement('div');
+
+    d.textContent=s;
+
+    return d.innerHTML;
+  }
+
+  function left(p){
+    return WIN[p.type]*H-(Date.now()-p.made);
+  }
+
+  function fmt(ms){
+    var m=Math.max(0,Math.floor(ms/60000));
+
+    return Math.floor(m/60)+'h '+('0'+(m%60)).slice(-2)+'m';
+  }
+
+  // ---- Fetch food donation posts ----
+
+  function fetchPosts(){
+
+    if(!ONLINE){
+      render();
+      return Promise.resolve();
+    }
+
+    return api('posts?select=*&order=made_at.desc&limit=200')
+      .then(function(rows){
+        posts=(rows||[]).map(toLocal);
+        render();
+      })
+      .catch(function(){
+        toast('Please check your internet connection or database.');
+      });
+  }
+
+  // ---- Render the live food donation list ----
+
   function render(){
+
     var items=sortByExpiry(posts.filter(function(p){
       return left(p)>0&&(filter==='all'||p.type===filter);
     }));
+
     var box=$('#list');
-    if(!items.length){box.innerHTML='<div class="empty">Abhi koi khana post nahi hua. Pehla post tum karo.</div>';return;}
+
+    if(!items.length){
+      box.innerHTML='<div class="empty">No food donations available right now. Be the first to donate!</div>';
+      return;
+    }
+
     box.innerHTML=items.map(function(p){
-      var l=left(p), pct=Math.round(l/(WIN[p.type]*H)*100), low=l<H;
-      return '<article class="card'+(low?' low':'')+(p.claimed?' done':'')+'">'+
-        '<div class="ring" style="--p:'+pct+'"><b><span>'+fmt(l)+'<small>bacha hai</small></span></b></div>'+
+
+      var l=left(p),
+          pct=Math.round(l/(WIN[p.type]*H)*100),
+          low=l<H;
+
+      return '<article class="card'+
+        (low?' low':'')+
+        (p.claimed?' done':'')+'">'+
+
+        '<div class="ring" style="--p:'+pct+'">'+
+          '<b><span>'+fmt(l)+
+          '<small>remaining</small></span></b>'+
+        '</div>'+
+
         '<div><h3>'+esc(p.place)+'</h3>'+
-        '<p class="meta"><span class="tag'+(p.type==='nv'?' nv':'')+'">'+(p.type==='nv'?'Non-veg':'Veg')+'</span>'+p.plates+' log ka khana</p>'+
-        '<div class="acts">'+(p.claimed
-          ? '<span class="meta">Pickup ho raha hai</span>'
-          : '<button class="btn" data-claim="'+p.id+'">Main utha lunga</button><a class="btn ghost" href="tel:'+esc(p.phone)+'">Call karo</a>')+
+
+        '<p class="meta">'+
+          '<span class="tag'+
+          (p.type==='nv'?' nv':'')+'">'+
+          (p.type==='nv'?'Non-Vegetarian':'Vegetarian')+
+          '</span>'+
+          p.plates+' servings available'+
+        '</p>'+
+
+        '<div class="acts">'+
+
+        (p.claimed
+          ? '<span class="meta">Food pickup in progress</span>'
+
+          : '<button class="btn" data-claim="'+p.id+'">Claim Food</button>'+
+            '<a class="btn ghost" href="tel:'+esc(p.phone)+'">Call Host</a>')+
+
         '</div></div></article>';
+
     }).join('');
   }
 
+  // ---- Handle food donation form submission ----
+
   $('#f').addEventListener('submit',function(e){
+
     e.preventDefault();
+
     var form=e.target;
+
     var type=document.querySelector('input[name=type]:checked').value;
+
     var ago=parseFloat($('#ago').value)||0;
-    if(ago>=WIN[type]){toast('Itna purana khana safe nahi hai. Post nahi ho sakta.');return;}
-    var made=Date.now()-ago*H;
-    var row={place:$('#place').value.trim(),type:type,plates:parseInt($('#plates').value,10),phone:$('#phone').value};
-    if(ONLINE){
-      api('posts',{method:'POST',headers:{Prefer:'return=minimal'},
-        body:JSON.stringify({place:row.place,type:row.type,plates:row.plates,phone:row.phone,made_at:new Date(made).toISOString()})})
-      .then(function(){form.reset();toast('Post ho gaya. Ab sabko dikhega.');return fetchPosts();})
-      .catch(function(){toast('Post nahi hua. Dobara try karo.');});
-    }else{
-      row.id=Date.now();row.made=made;row.claimed=false;
-      posts.unshift(row);localSave();render();form.reset();toast('Post ho gaya.');
+
+    if(ago>=WIN[type]){
+      toast('This food is too old according to the demonstration time limit.');
+      return;
     }
+
+    var made=Date.now()-ago*H;
+
+    var row={
+      place:$('#place').value.trim(),
+      type:type,
+      plates:parseInt($('#plates').value,10),
+      phone:$('#phone').value
+    };
+
+    if(ONLINE){
+
+      api('posts',{
+        method:'POST',
+
+        headers:{
+          Prefer:'return=minimal'
+        },
+
+        body:JSON.stringify({
+          place:row.place,
+          type:row.type,
+          plates:row.plates,
+          phone:row.phone,
+          made_at:new Date(made).toISOString()
+        })
+
+      })
+      .then(function(){
+        form.reset();
+
+        toast('Donation published successfully!');
+
+        return fetchPosts();
+      })
+      .catch(function(){
+        toast('Failed to publish donation. Please try again.');
+      });
+
+    }else{
+
+      row.id=Date.now();
+      row.made=made;
+      row.claimed=false;
+
+      posts.unshift(row);
+
+      localSave();
+      render();
+
+      form.reset();
+
+      toast('Donation published successfully!');
+    }
+
     $('#feed').scrollIntoView({behavior:'smooth'});
   });
 
+  // ---- Handle food donation claims ----
+
   $('#list').addEventListener('click',function(e){
-    var id=e.target.getAttribute('data-claim'); if(!id)return;
+
+    var id=e.target.getAttribute('data-claim');
+
+    if(!id)return;
+
     if(ONLINE){
-      api('posts?id=eq.'+encodeURIComponent(id),{method:'PATCH',headers:{Prefer:'return=minimal'},body:JSON.stringify({claimed:true})})
-      .then(function(){toast('Claim ho gaya. Host ko call karke pickup tay karo.');return fetchPosts();})
-      .catch(function(){toast('Claim nahi hua. Dobara try karo.');});
+
+      api('posts?id=eq.'+encodeURIComponent(id),{
+        method:'PATCH',
+
+        headers:{
+          Prefer:'return=minimal'
+        },
+
+        body:JSON.stringify({
+          claimed:true
+        })
+
+      })
+      .then(function(){
+        toast('Food claimed! Contact the host to arrange pickup.');
+
+        return fetchPosts();
+      })
+      .catch(function(){
+        toast('Failed to claim food. Please try again.');
+      });
+
     }else{
-      posts.forEach(function(p){if(String(p.id)===id)p.claimed=true;});
-      localSave();render();toast('Claim ho gaya. Host ko call karke pickup tay karo.');
+
+      posts.forEach(function(p){
+        if(String(p.id)===id)p.claimed=true;
+      });
+
+      localSave();
+      render();
+
+      toast('Food claimed! Contact the host to arrange pickup.');
     }
   });
 
+  // ---- Food category filters ----
+
   document.querySelectorAll('.chip').forEach(function(c){
+
     c.addEventListener('click',function(){
+
       filter=c.getAttribute('data-f');
-      document.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed',x===c);});
+
+      document.querySelectorAll('.chip').forEach(function(x){
+        x.setAttribute('aria-pressed',x===c);
+      });
+
       render();
     });
   });
+
+  // ---- Interactive food plate ----
+
   document.querySelectorAll('.bowl').forEach(function(b){
-    b.addEventListener('click',function(){$('#thaliNote').textContent=b.getAttribute('data-t');});
+
+    b.addEventListener('click',function(){
+      $('#thaliNote').textContent=b.getAttribute('data-t');
+    });
   });
 
+  // ---- Initialize application ----
+
   posts=ONLINE?[]:localLoad();
+
   fetchPosts();
+
   setInterval(render,30000);
+
   if(ONLINE)setInterval(fetchPosts,20000);
 
-  // ---- PWA ----
-  if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}
+  // ---- Progressive Web App service worker ----
+
+  if('serviceWorker' in navigator){
+
+    window.addEventListener('load',function(){
+
+      navigator.serviceWorker.register('sw.js').catch(function(){});
+
+    });
+  }
+
 })();
 </script>
+
 </body>
 </html>
