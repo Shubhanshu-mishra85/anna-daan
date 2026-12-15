@@ -1,96 +1,104 @@
-<div align="center">
+🍛 Anna Daan
 
-# 🍛 Anna Daan
+Anna Daan, Mahadaan.
 
-### *Anna daan, mahadaan.*
-**Shaadi ka bacha khana, kisi ki thaali tak. Timer khatam hone se pehle.**
+Turning leftover food into someone's next meal — before the timer runs out.
 
-[**▶ Live Demo**](https://shubhanshu-mishra85.github.io/anna-daan/) &nbsp;·&nbsp; HTML · CSS · JavaScript · SQL · PWA &nbsp;·&nbsp; No login
+Food left over after a wedding or event can reach someone in need instead of going to waste.
 
-</div>
-
----
-
-## Ek scene socho
-
-Raat ke 11 baje. Shaadi khatam. 80 logon ka dal-chawal, sabzi aur mithai bach gayi hai.
-Halwai bolta hai, *"Bhaiya, ab ye fenkna padega."*
-
-Wahi se 2 km door kuch log aaj raat bhookhe soye hain.
-
-**Khana waha hai. Zarooratmand yaha hai. Beech me koi nahi hai.**
-Anna Daan wahi "beech wala" hai.
+🔗 Live Demo | HTML · CSS · JavaScript · SQL · PWA · No Login Required
 
 ---
 
-## Ye kaam kaise karta hai
+💡 Imagine This Situation
 
-| Kaun | Kya karta hai | Time |
-|---|---|---|
-| 🧑‍🍳 **Host** | Jagah, khana (veg/non-veg), kitne log ka, kab bana, phone number daalta hai | 30 second |
-| 🙋 **Volunteer / NGO** | Live list dekhta hai, **"Main utha lunga"** dabata hai ya seedha call karta hai | 1 tap |
-| 🍽️ **Zarooratmand** | Garam, safe khana milta hai | Timer ke andar |
+It's 11 PM. The wedding is over. Around 80 people worth of rice, vegetables, and sweets are left.
 
----
+The host says, "Brother, please take it away before it gets spoiled."
 
-## Khaas baat: khana ek ghadi ke saath aata hai
+Meanwhile, just 2 km away, some people are going to sleep hungry.
 
-Har post ke saath ek **ghoomta hua timer ring** hota hai. Jaise time bachta kam hota hai, ring chhota hota jaata hai, aur **1 ghante se kam bachne pe laal** ho jaata hai.
+There is food available, and there are people who need it. The problem is that they cannot find each other.
 
-| Khana | Safe time |
-|---|---|
-| 🥗 Veg (dal, chawal, sabzi, roti) | **6 ghante** |
-| 🍗 Non-veg | **4 ghante** |
-
-- Isse zyada purana khana **post hi nahi hota**.
-- Time khatam hote hi post **apne aap hat jaata hai**.
-- Matlab kisi ko baasi khana jaane ka khatra nahi.
+Anna Daan bridges this gap.
 
 ---
 
-## Aur kya-kya hai
+⚙️ How It Works
 
-- 🍛 **Interactive thaali:** home page ki katori dabao, us khane ka safe time dikhega
-- 🔎 **Filter:** Sab / Veg / Non-veg
-- 📞 **Seedha call:** beech me koi commission ya middleman nahi
-- 📲 **PWA:** phone ki home screen pe app ki tarah install hota hai
-- 🌗 **Dark mode** aur phone pe bhi poora sahi dikhta hai
-- 🗣️ **Hinglish me likha hai**, jo har kisi ko samajh aaye
+Who| What They Do| Time
+🧑‍🍳 Host| Shares the location, food type (veg/non-veg), quantity, and contact number.| 30 seconds
+🙋 Volunteer / NGO| Checks the live list, claims a food donation, and contacts the host directly.| 1 tap
+🍽️ Beneficiary| Receives fresh and safe food.| Within the timer
 
 ---
 
-## Chalao apne computer pe
+⏳ Important: Food Comes With a Time Limit
 
-```bash
-git clone https://github.com/shubhanshu-mishra85/anna-daan.git
+Every food donation has a countdown timer. As time passes, the remaining safe consumption window decreases.
+
+Food Type| Safe Time
+🥗 Vegetarian (Dal, Rice, Vegetables, Roti)| 6 hours
+🍗 Non-Vegetarian| 4 hours
+
+- Food posts automatically expire after the specified time.
+- Expired posts are no longer available for claiming.
+- This helps reduce the risk of distributing spoiled food.
+- These are general demonstration guidelines, not a guarantee of food safety. Always inspect food and confirm safe storage and handling.
+
+---
+
+✨ Key Features
+
+- 🍛 Interactive Food Plate: Click a bowl on the homepage to check the remaining safe time.
+- 🔎 Food Filters: Filter donations by All, Vegetarian, and Non-Vegetarian.
+- 📞 Direct Contact: Hosts and volunteers connect directly without commissions or middlemen.
+- 📲 Progressive Web App (PWA): Install the website on your phone like a regular app.
+- 🌙 Dark Mode: A dark interface with a comfortable visual appearance.
+- 🌐 Hindi-Friendly Interface: Designed to be easy to understand and accessible.
+
+---
+
+💻 Getting Started
+
+Clone the repository:
+
+git clone https://github.com/Shubhanshu-mishra85/anna-daan.git
 cd anna-daan
-# index.html ko browser me kholo. Bas.
-```
 
-## GitHub Pages pe live karo
+Open "index.html" in your browser.
 
-1. Repo me `index.html` aur `README.md` daalo
-2. **Settings → Pages → Branch: `main` → `/ (root)` → Save**
-3. 1-2 minute me link ready
+No additional installation is required.
 
 ---
 
-## Banaya kis se
+🚀 Deploy on GitHub Pages
 
-| | |
-|---|---|
-| **HTML** | page ka structure |
-| **CSS** | thaali aur timer ring ka design |
-| **JavaScript** | form, claim button, timer, database se baat (`fetch`) |
-| **SQL** | `schema.sql`: posts table, index, row level security (Supabase / PostgreSQL) |
-| **DBMS** | table design, constraints (check), primary key, index |
-| **DSA** | **Min-Heap**: sabse kam time bacha khana list me sabse upar |
-| **PWA** | `manifest.json` + `sw.js`: phone me install, offline chalne wala app shell |
+1. Upload "index.html" and "README.md" to your repository.
+2. Open Settings → Pages.
+3. Select the "main" branch and "/ (root)" folder.
+4. Click Save.
+5. Your website will be published after deployment.
 
-Koi framework nahi, koi library nahi.
+---
 
-```
+🛠️ Technologies Used
+
+Technology| Purpose
+HTML5| Website structure
+CSS3| Layout, food plate and timer ring design
+JavaScript| Forms, claim buttons, countdown timers and browser-side data handling
+SQL| Database schema, tables, indexes and constraints
+DBMS| Table design, primary keys and data management concepts
+DSA| Min-Heap concept for prioritizing food donations with less remaining time
+PWA| "manifest.json" and "sw.js" for installation and offline app shell
+
+No frameworks or external libraries are used.
+
+📁 Project Structure
+
 anna-daan/
+│
 ├── index.html
 ├── manifest.json
 ├── sw.js
@@ -98,43 +106,46 @@ anna-daan/
 ├── icon-512.png
 ├── schema.sql
 └── README.md
-```
 
 ---
 
-## Abhi kya adhura hai
+⚠️ Current Project Status
 
-Honest rahte hain: jab tak database (Supabase) connect nahi hota, ye **demo mode** me chalta hai aur post sirf **usi browser me** save hote hain.
+This project is currently running in demo mode.
 
-## Aage kya aayega
+- The Supabase database is not connected yet.
+- Food donation posts are currently saved only in the same browser.
+- Live synchronization between different users is not available yet.
 
-- [ ] 🔥 Supabase (SQL) se **sabko ek hi live list**
-- [ ] 📍 Paas ke NGO/volunteer ko location ke hisaab se dikhana
-- [ ] 💬 WhatsApp / push notification
-- [ ] 📷 Khane ki photo
-- [ ] ✅ Verified NGO badge
-- [ ] 🌐 Hindi / regional language toggle
+The project is being developed with transparency about its current limitations.
 
 ---
 
-## Dhyan rakho
+🔮 Future Improvements
 
-Timer ek general guideline hai. Khana dene aur lene se pehle **khud dekh aur sunghke** confirm karo.
-
-## Contribute
-
-Idea ya pull request ka swagat hai. Bada badlav ho toh pehle ek issue khol do.
-
-## License
-
-MIT, free hai. Copy karo, sudharo, apne sheher ke liye banao.
+- [ ] Integrate Supabase SQL database for a shared live donation list.
+- [ ] Show nearby NGOs and volunteers based on location.
+- [ ] Add WhatsApp and push notifications.
+- [ ] Allow users to upload food photographs.
+- [ ] Introduce verified NGO badges.
+- [ ] Add Hindi and regional language support.
 
 ---
 
-<div align="center">
+🛡️ Food Safety Notice
 
-**Made with ❤️ by ⭕❗⭕**
+The timer is a general guideline, not a food safety certification. Always inspect food, verify storage conditions, and confirm that it is safe before distribution or consumption.
 
-*Khana kachre me nahi, kisi ki thaali me jaana chahiye.*
+---
 
-</div>
+🤝 Contribute
+
+Ideas, suggestions, and pull requests are welcome.
+
+If you have an idea that can improve Anna Daan, feel free to contribute.
+
+Let's reduce food waste and help people in need, one meal at a time.
+
+---
+
+Made with ❤️ by Shubhanshu Mishra
